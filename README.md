@@ -38,6 +38,7 @@ uv run --group task2 eval.py
 
 # Task 3: MNIST training
 uv run --group task3
+# Then run task3/MNIST.ipynb
 
 # Task 4: YOLO video detection (place inputvideo.mp4)
 cd task4
@@ -53,7 +54,7 @@ Models auto-download on first run. Use GPU for faster inference where supported.
 .
 ├── pyproject.toml     # Dependencies & config 
 ├── uv.lock           # Lockfile
-├── MNIST.ipynb       # Task 3: MNIST pipeline [attached_file:2]
+├── MNIST.g       # Task 3: MNIST pipeline [attached_file:2]
 ├── eval.py (x3)      # Task-specific evaluation scripts
 └── README.md
 ```
