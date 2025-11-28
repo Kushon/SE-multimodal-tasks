@@ -1,0 +1,41 @@
+[project]
+name = "masha-toxic"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+task1 = [
+    "datasets<=3.6.0",
+    "ipykernel>=7.1.0",
+    "ipywidgets>=8.1.8",
+    "jupyter>=1.1.1",
+    "kaggle>=1.8.2",
+    "scikit-learn>=1.7.2",
+    "torch>=2.9.1",
+    "transformers>=4.57.3",
+]
+task2 = [
+    "datasets>=3.6.0",
+    "evaluate>=0.4.6",
+    "jiwer>=4.0.0",
+    "librosa>=0.11.0",
+    "soundfile>=0.13.1",
+    "torch>=2.9.1",
+    "transformers>=4.57.3",
+]
+task3 = [
+    "ipykernel>=7.1.0",
+    "ipywidgets>=8.1.8",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.10.7",
+    "numpy>=2.3.5",
+    "torch>=2.9.1",
+    "torchvision>=0.24.1",
+]
+task4 = [
+    "opencv-python>=4.11.0.86",
+    "ultralytics>=8.3.232",
+]
